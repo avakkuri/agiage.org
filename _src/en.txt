@@ -1,0 +1,40 @@
+language Language
+apps Apps
+headline Follow your journey in real time
+junatnyt Find Finnish trains on the map, check platforms and track delays. Play Aatos’s quiz on the way in version 1.6.0.
+nyssenyt Find your nearest stop and follow buses, trams and trains. Plan your journey, including transfers.
+bahnjetzt See public transport in Berlin, Brandenburg and Hamburg on the map. Check departures and disruptions before you go.
+support Support and feedback
+contact Please include the app name, version and phone model. Leave out personal and travel details unless needed to resolve your issue.
+web Privacy on Agiage.org
+hosting GitHub Pages serves this site and logs visitor IP addresses for security. The legal basis is our legitimate interest in providing and securing the site. Agiage.org sets no cookies of its own and uses no analytics. GitHub’s notice explains log retention and transfers, including to the US. External sites have their own privacy notices.
+policy Privacy policy
+date Updated 21 December 2026
+controller The controller is Ari Vakkuri, Finland. For support and privacy requests, email @mail. We process your email address, message and attachments in Gmail based on our legitimate interest in responding. Retention depends on the time needed to handle the matter and any associated legal claims.
+local-title What stays on your device?
+local No account is needed. Settings, favourites and history stay on your device until you clear them in settings or remove the app. This does not erase data already sent to services or your store purchase history. Location access is optional and helps centre the map and find nearby stations or stops. You can revoke access in your device settings.
+train-title Trains, weather and external links
+train Timetable and traffic requests to providers including Fintraffic’s Digitraffic can include train number, station and date. Choosing local weather sends coordinates to the Finnish Meteorological Institute. The app downloads disruption information and quiz packs and sends request counts. Opening an external calculator may pass the train, date, platform and originating screen to that service. We use these data to provide the chosen feature (GDPR Art. 6(1)(b)) and monitor request quotas (Art. 6(1)(f)).
+quiz-title Aatos’s quiz
+quiz Settings, age group selection, saved game and play history stay on the device. Two players share one device. Firebase Analytics events may include mode, topic, difficulty, number of correct answers and score. Reporting a question sends its ID and your selected reason. These events exclude question text, individual answers and age group selection. Ads may appear between rounds.
+crash-title Troubleshooting
+crash Firebase Crashlytics receives crash and error reports with stack traces, installation identifiers, device and version details. Our legitimate interest is to diagnose and fix faults (Art. 6(1)(f)). Google starts deleting crash data and related identifiers after 90 days.
+finland-title Transport in Finland
+finland Depending on your request, Digitransit and transport data providers process stops, search terms, map area, origin and destination. Planning a journey from your location sends your coordinates. This is necessary to provide the requested service (Art. 6(1)(b)).
+germany-title Routes in Germany
+germany A proxy sends map area, search terms and journey endpoints to VBB for Berlin and Brandenburg or HVV for Hamburg. Selecting your location as the origin also sends coordinates (Art. 6(1)(b)). Technical logs at AWS in Stockholm may contain terms and coordinates for 14 days. The proxy does not store IP addresses. City and language are sent for disruption notices and request counts for quota monitoring (Art. 6(1)(f)).
+map-title Maps and connections
+map Google Maps receives IP address, map area, device and usage information to provide the map (Art. 6(1)(b)). Other online services and hosting provider Amazon Web Services also process connection data such as IP addresses and request times. Protecting services against abuse is a legitimate interest (Art. 6(1)(f)).
+analytics-title Usage statistics
+analytics Google Firebase Analytics groups events by a random installation ID. Events can include screens, lines or stations viewed, search terms, purchases, usage duration, device information and approximate region. Avoid personal details in searches. Our legitimate interest is improving the app (Art. 6(1)(f)). Where consent is required, the basis is consent (Art. 6(1)(a)).
+ads-title Advertising and choices
+ads Google AdMob and advertising partners listed on the consent form may process IP address, approximate location, device and advertising identifiers, ad views, clicks and diagnostics. Personalisation relies on consent (Art. 6(1)(a)). Even non-personalised ads can involve technical data for frequency limits and fraud prevention (Art. 6(1)(f)). You can change choices in Google’s consent form when offered and restrict your advertising ID in device settings. iOS tracking permission is separate. Contact us for help withdrawing consent.
+buy-title Purchases
+buy Apple or Google handles payment. The app receives product and transaction data to verify or restore purchases (Art. 6(1)(b)). The developer does not receive card details. Buying ad removal switches off ads.
+transfer-title Recipients and transfers
+transfer Providers include Google Ireland Limited, Amazon Web Services EMEA SARL and your app store. Data may be processed outside the EEA, including in the US. Safeguards include, where applicable, EU adequacy decisions such as the EU–US Data Privacy Framework for participating organisations, or European Commission standard contractual clauses. Email us for details and a copy of the safeguards.
+duration-title Other retention periods
+duration Google Analytics settings determine retention of user and event data (typically 2 or 14 months). Aggregate reports may last longer. Providers retain advertising, security and purchase data according to their purposes, fraud investigations and statutory obligations.
+rights-title Your rights
+rights You can request access, correction, erasure, restriction and, where applicable, portability. You can object to processing based on legitimate interests and withdraw consent for future processing. Please identify the service in your request. We may be unable to relate a pseudonymous event to you. We make no automated decisions that significantly affect you. You can complain to the Finnish Data Protection Ombudsman or your local supervisory authority.
+sources Further information

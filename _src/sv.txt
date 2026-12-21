@@ -1,0 +1,40 @@
+language Språk
+apps Appar
+headline Följ din resa i realtid
+junatnyt Se Finlands tåg på kartan, kontrollera avgångsspår och följ förseningar. Spela Aatos frågesport under resan i version 1.6.0.
+nyssenyt Hitta närmaste hållplats och följ bussar, spårvagnar och tåg. Planera resan med byten.
+bahnjetzt Se kollektivtrafiken i Berlin, Brandenburg och Hamburg på kartan. Kontrollera avgångar och störningar innan du åker.
+support Support och respons
+contact Ange appens namn och version samt din telefonmodell. Utelämna person- och reseuppgifter om de inte behövs för att lösa problemet.
+web Dataskydd på Agiage.org
+hosting GitHub Pages levererar sidorna och loggar besökares IP-adresser av säkerhetsskäl. Grunden är vårt berättigade intresse av att driva och skydda webbplatsen. Agiage.org använder inga egna kakor eller besöksanalys. GitHubs policy beskriver lagring och överföringar, bland annat till USA. Externa webbplatser har egna dataskyddspolicyer.
+policy Dataskyddspolicy
+date Uppdaterad 21 december 2026
+controller Personuppgiftsansvarig är Ari Vakkuri, Finland. Kontakta @mail för support och dataskyddsärenden. Vi behandlar din e-postadress, ditt meddelande och bilagor i Gmail utifrån vårt berättigade intresse av att besvara frågor. Lagringstiden beror på hur länge uppgifterna behövs för ärendet och eventuella rättsliga anspråk.
+local-title Vad sparas på din enhet?
+local Du behöver inget konto. Inställningar, favoriter och historik sparas på enheten tills du rensar dem i inställningarna eller tar bort appen. Det raderar inte uppgifter som redan skickats till tjänster eller butikens köphistorik. Platsåtkomst är frivillig och används för att centrera kartan och hitta stationer eller hållplatser i närheten. Återkalla behörigheten i enhetens inställningar.
+train-title Tåg, väder och externa länkar
+train Förfrågningar om tidtabeller och trafik till bland annat Fintraffics Digitraffic kan innehålla tågnummer, station och datum. Lokalt väder skickar koordinater till Meteorologiska institutet. Appen hämtar störningsinformation och frågepaket samt skickar antalet anrop. Om du öppnar en extern kalkylator kan tåg, datum, plattform och ursprungsvy överföras. Uppgifterna behövs för den valda funktionen (GDPR art. 6.1 b) och för att övervaka användningskvoter (6.1 f).
+quiz-title Aatos frågesport
+quiz Inställningar, åldersgrupp, sparat spel och spelhistorik finns på enheten. Två spelare delar enhet. Händelser i Firebase Analytics kan innehålla spelläge, ämne, svårighetsgrad, antal rätt och resultat. Om du rapporterar ett fel skickas frågans id och vald orsak. Frågetext, enskilda svar och åldersgrupp ingår inte i händelserna. Annonser kan visas mellan omgångarna.
+crash-title Felsökning
+crash Firebase Crashlytics tar emot fel- och kraschrapporter med anropsstackar, installations-id, enhets- och versionsuppgifter. Vårt berättigade intresse är att hitta och rätta fel (6.1 f). Google börjar radera kraschuppgifter och tillhörande identifierare efter 90 dagar.
+finland-title Trafik i Finland
+finland Beroende på sökning behandlar Digitransit och trafiktjänster hållplatser, sökord, kartområde samt resans start och mål. Om du väljer din position som start skickas även koordinaterna. Uppgifterna behövs för tjänsten (6.1 b).
+germany-title Resor i Tyskland
+germany VBB i Berlin och Brandenburg samt HVV i Hamburg får kartområde, sökord och resans ändpunkter via en mellanserver. Väljer du din position som start skickas även koordinater (6.1 b). Tekniska loggar hos AWS i Stockholm kan innehålla sökord och koordinater i 14 dagar. Mellanservern sparar inga IP-adresser. Stad och språk skickas för störningsmeddelanden och antal anrop för kvotövervakning (6.1 f).
+map-title Karta och anslutningar
+map Google Maps tar emot IP-adress, kartområde, enhets- och användningsuppgifter för att visa kartan (6.1 b). Även andra nättjänster och serverleverantören Amazon Web Services behandlar anslutningsdata som IP-adress och tidpunkt. Att förebygga missbruk är ett berättigat intresse (6.1 f).
+analytics-title Användningsstatistik
+analytics Google Firebase Analytics kopplar händelser till ett slumpmässigt installations-id. Uppgifterna kan omfatta öppnade vyer, linjer eller stationer, sökord, köp, användningstid, enhetsuppgifter och ungefärlig region. Undvik personuppgifter i sökfält. Vårt berättigade intresse är att utveckla appen (6.1 f). Där samtycke krävs är det grunden för behandlingen (6.1 a).
+ads-title Annonser och val
+ads Google AdMob och annonspartners som anges i samtyckesformuläret kan behandla IP-adress, ungefärlig plats, enhets- och annons-id, annonsvisningar, klick och diagnostik. Anpassning bygger på samtycke (6.1 a). Även oanpassade annonser kan kräva tekniska data för att begränsa antalet visningar och förebygga bedrägerier (6.1 f). Ändra val i Googles samtyckesformulär när det erbjuds och begränsa annons-id i enhetens inställningar. iOS har separat spårningstillstånd. Kontakta oss för hjälp att återkalla samtycke.
+buy-title Köp
+buy Apple eller Google hanterar betalningen. Appen får produkt- och transaktionsuppgifter för att bekräfta eller återställa köp (6.1 b). Utvecklaren får inga kortuppgifter. Köp av annonsborttagning stänger av annonser.
+transfer-title Mottagare och överföringar
+transfer Leverantörer är bland andra Google Ireland Limited, Amazon Web Services EMEA SARL och din appbutik. Uppgifter kan behandlas utanför EES, bland annat i USA. Skyddet kan bygga på EU:s beslut om adekvat skyddsnivå, exempelvis ramen för dataskydd mellan EU och USA för anslutna organisationer, eller kommissionens standardavtalsklausuler. Be om information och en kopia av skyddsåtgärderna per e-post.
+duration-title Övriga lagringstider
+duration Google Analytics inställningar avgör hur länge användar- och händelsedata sparas (vanligen 2 eller 14 månader). Sammanställda rapporter kan sparas längre. Lagring av annons-, säkerhets- och köpuppgifter beror på leverantörernas ändamål, utredning av missbruk och rättsliga skyldigheter.
+rights-title Dina rättigheter
+rights Du kan begära tillgång, rättelse, radering, begränsning och i tillämpliga fall dataportabilitet. Du kan invända mot behandling utifrån berättigat intresse och återkalla samtycke för framtida behandling. Ange vilken tjänst ärendet gäller. Vi kan inte alltid koppla en pseudonym händelse till dig. Vi fattar inga automatiserade beslut som påverkar dig i betydande grad. Du kan klaga hos dataombudsmannen i Finland eller din lokala tillsynsmyndighet.
+sources Mer information

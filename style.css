@@ -1,0 +1,44 @@
+:root{color-scheme:dark;--yellow:#ffd400;--muted:#c0c0c0;--rule:1px solid #303030}
+*{box-sizing:border-box}
+body{margin:auto;padding:0 6vw;max-width:1320px;background:#050505;color:#fff;font:1rem/1.58 system-ui,sans-serif;overflow-wrap:anywhere}
+body::before{content:"";position:absolute;inset:0 0 auto;height:570px;z-index:-1;background:linear-gradient(transparent,#050505),linear-gradient(#ffd4000a 1px,transparent 1px),linear-gradient(90deg,#ffd4000a 1px,transparent 1px);background-size:auto,60px 60px,60px 60px}
+header,footer,.brand,.intro,.identity,.references,nav,.stores{display:flex;align-items:center;gap:1em;flex-wrap:wrap}
+header,.intro{justify-content:space-between}
+header{padding:30px 0;border-bottom:var(--rule)}
+a{color:var(--yellow);text-underline-offset:.25em}
+a:hover{color:white}
+:focus-visible{outline:3px solid white;outline-offset:4px}
+.brand{font-size:1.55rem;font-weight:800;letter-spacing:-.04em;gap:.45em;text-decoration:none}
+.brand b{color:#111;background:linear-gradient(145deg,#ffe668,#ffc400);border-radius:11px;width:42px;text-align:center;line-height:42px}
+.brand span span{color:white}
+nav{gap:4px}
+nav a,.stores a{display:inline-block;text-decoration:none;color:#eee;border-radius:8px;font-size:.88rem;font-weight:650;padding:10px}
+nav a:hover,.stores a:hover{background:#393939}
+nav [aria-current]{background:#ffd40020;color:var(--yellow)}
+h1,h2,p{margin:0}
+h1,h2{line-height:1.12;letter-spacing:-.045em;text-wrap:balance}
+h1{font-size:clamp(2.35rem,5vw,4.7rem)}
+.intro{padding:clamp(36px,6vw,80px) 0}
+.intro h1{max-width:62%}
+svg{width:31%}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+article{background:#141414;border:var(--rule);border-radius:22px;padding:clamp(20px,2.1vw,32px);display:flex;align-items:flex-start;flex-direction:column}
+img{border-radius:22%;margin-bottom:20px}
+h2{font-size:1.75rem}
+p{margin:14px 0;color:var(--muted);max-width:75ch}
+.stores{margin-top:auto;gap:8px;padding:12px 0 18px}
+.stores a{border:1px solid #464646}
+.policy{font-weight:600}
+section,footer{margin-top:42px;padding-top:32px;border-top:var(--rule)}
+footer{color:var(--muted);padding-bottom:40px;font-size:.9rem}
+footer span{margin-right:auto}
+.document{max-width:720px;margin:36px auto 70px;font-size:1.08rem}
+.document p{color:#ddd;line-height:1.7}
+.document h1{font-size:clamp(2rem,4.5vw,3.8rem);hyphens:auto}
+.identity{color:var(--muted);margin:38px 0 20px}
+.identity img{margin:0}
+.identity strong{font-size:1.35rem;color:white}
+.references{margin-top:20px}
+@media(max-width:980px){.stores a{font-size:.8rem;padding:10px 7px}.cards{gap:10px}}
+@media(max-width:850px){.cards{grid-template-columns:1fr;gap:18px}.stores a{font-size:.9rem;padding:10px 14px}article{padding:26px}.intro h1{max-width:100%}svg{display:none}}
+@media(max-width:520px){header{padding:18px 0;gap:10px}.brand{font-size:1.23rem}.brand b{width:34px;line-height:34px}nav a{padding:12px 6px}footer{align-items:flex-start;flex-direction:column}.intro{padding:32px 0}article{padding:21px}}
