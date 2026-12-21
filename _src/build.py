@@ -74,11 +74,17 @@ def render(lang):
         sections += ['map', 'analytics', 'ads', 'buy', 'transfer', 'duration', 'rights']
         notes = ''
         for key in sections:
-            notes += f'<section id="{key}"><h2>{t(key+"-title")}</h2><p>{t(key)}</p></section>\n'
+            extra = ''
+            if key == 'rights':
+                extra = f'<p>{t("request")}</p>'
+            elif key == 'analytics':
+                extra = f'<p>{t("search" if slug == "junatnyt" else "terms")}</p>'
+            notes += f'<section id="{key}"><h2>{t(key+"-title")}</h2><p>{t(key)}</p>{extra}</section>\n'
         more = ''
         if slug == 'bahnjetzt':
             url = 'https://www.bahnjetzt.de/'
             more = f'<a href="{url}{"datenschutz/" if lang == "de" else "en/privacy/"}">BahnJetzt.de · {t("policy")} ↗</a>'
+            more += f'<a href="{url}{"impressum/" if lang == "de" else "en/imprint/"}">{t("legal")} ↗</a>'
         page(slug, name + ' · ' + t('policy'), name + ' · ' + t('local'), f"""
 <div class="document">
 <a href="{path(lang)}#{slug}">← {t('apps')}</a>

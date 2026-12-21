@@ -26,7 +26,7 @@ germany Berliinin ja Brandenburgin VBB ja Hampurin HVV saavat palvelimen välity
 map-title Kartta ja verkkoyhteydet
 map Google Maps saa IP-osoitteen, kartalla näkyvän alueen sekä laite- ja käyttötietoja kartan toimittamiseksi (6.1 b). Myös muut verkkopalvelut ja palvelininfrastruktuurin tarjoaja Amazon Web Services käsittelevät yhteyden teknisiä tietoja, kuten IP-osoitetta ja pyynnön aikaa. Palvelun suojaaminen väärinkäytöltä on oikeutettu etu (6.1 f).
 analytics-title Käyttötilastot
-analytics Google Firebase Analytics yhdistää tapahtumia satunnaisella asennustunnisteella. Tapahtumiin voi sisältyä avattuja näkymiä, linjoja tai asemia, hakusanoja, ostoja, käyttöaikoja, laitetietoja ja likimääräinen alue. Vältä henkilötietoja hakukentissä. Tavoitteena on sovelluksen kehittäminen oikeutetun edun perusteella (6.1 f). Suostumusta edellyttävän käsittelyn peruste on suostumus (6.1 a).
+analytics Google Firebase Analytics yhdistää tapahtumia satunnaisella asennustunnisteella. Tapahtumiin voi sisältyä avattuja näkymiä, linjoja tai asemia, hakuja, ostoja, käyttöaikoja, laitetietoja ja likimääräinen alue. Vältä henkilötietoja hakukentissä. Tavoitteena on sovelluksen kehittäminen oikeutetun edun perusteella (6.1 f). Suostumusta edellyttävän käsittelyn peruste on suostumus (6.1 a).
 ads-title Mainokset ja valintasi
 ads Google AdMob ja suostumuslomakkeessa mainitut mainoskumppanit voivat käsitellä IP-osoitetta, likimääräistä sijaintia, laite- ja mainostunnisteita, mainosnäyttöjä, klikkauksia ja diagnostiikkaa. Personointi perustuu suostumukseen (6.1 a). Myös personoimaton mainonta voi vaatia teknisiä tietoja näyttömäärien rajoittamiseen ja väärinkäytösten torjuntaan (6.1 f). Voit muuttaa valintoja Googlen suostumuslomakkeessa sen ollessa tarjolla ja rajoittaa mainostunnistetta laitteen asetuksissa. iOS:n seurantalupa on erillinen. Saat apua suostumuksen peruuttamiseen sähköpostitse.
 buy-title Ostokset
@@ -38,3 +38,7 @@ duration Google Analyticsin käyttäjä- ja tapahtumatietojen säilytys määrä
 rights-title Oikeutesi
 rights Voit pyytää pääsyä tietoihin, oikaisua, poistoa, käsittelyn rajoittamista ja soveltuvin osin siirtoa. Voit vastustaa oikeutettuun etuun perustuvaa käsittelyä ja perua suostumuksen tulevan käsittelyn osalta. Kerro mitä palvelua pyyntö koskee. Emme aina voi yhdistää pseudonymisoitua tapahtumaa sinuun. Emme tee sinuun merkittävästi vaikuttavia automaattisia päätöksiä. Voit kannella tietosuojavaltuutetulle tai oman maasi valvontaviranomaiselle.
 sources Lisätietoja
+request Ilmoita viestissäsi, mitä tietoja haluat tarkastaa tai poistaa. @mail
+search Vanhemmissa versioissa hakukentän teksti voi välittyä käyttötilastoihin myös kirjoittamisen aikana.
+legal Palveluntarjoajan tiedot
+terms Hakukentän teksti voi välittyä käyttötilastoihin myös kirjoittamisen aikana.

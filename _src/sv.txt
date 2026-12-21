@@ -26,7 +26,7 @@ germany VBB i Berlin och Brandenburg samt HVV i Hamburg får kartområde, sökor
 map-title Karta och anslutningar
 map Google Maps tar emot IP-adress, kartområde, enhets- och användningsuppgifter för att visa kartan (6.1 b). Även andra nättjänster och serverleverantören Amazon Web Services behandlar anslutningsdata som IP-adress och tidpunkt. Att förebygga missbruk är ett berättigat intresse (6.1 f).
 analytics-title Användningsstatistik
-analytics Google Firebase Analytics kopplar händelser till ett slumpmässigt installations-id. Uppgifterna kan omfatta öppnade vyer, linjer eller stationer, sökord, köp, användningstid, enhetsuppgifter och ungefärlig region. Undvik personuppgifter i sökfält. Vårt berättigade intresse är att utveckla appen (6.1 f). Där samtycke krävs är det grunden för behandlingen (6.1 a).
+analytics Google Firebase Analytics kopplar händelser till ett slumpmässigt installations-id. Uppgifterna kan omfatta öppnade vyer, linjer eller stationer, sökningar, köp, användningstid, enhetsuppgifter och ungefärlig region. Undvik personuppgifter i sökfält. Vårt berättigade intresse är att utveckla appen (6.1 f). Där samtycke krävs är det grunden för behandlingen (6.1 a).
 ads-title Annonser och val
 ads Google AdMob och annonspartners som anges i samtyckesformuläret kan behandla IP-adress, ungefärlig plats, enhets- och annons-id, annonsvisningar, klick och diagnostik. Anpassning bygger på samtycke (6.1 a). Även oanpassade annonser kan kräva tekniska data för att begränsa antalet visningar och förebygga bedrägerier (6.1 f). Ändra val i Googles samtyckesformulär när det erbjuds och begränsa annons-id i enhetens inställningar. iOS har separat spårningstillstånd. Kontakta oss för hjälp att återkalla samtycke.
 buy-title Köp
@@ -38,3 +38,7 @@ duration Google Analytics inställningar avgör hur länge användar- och hände
 rights-title Dina rättigheter
 rights Du kan begära tillgång, rättelse, radering, begränsning och i tillämpliga fall dataportabilitet. Du kan invända mot behandling utifrån berättigat intresse och återkalla samtycke för framtida behandling. Ange vilken tjänst ärendet gäller. Vi kan inte alltid koppla en pseudonym händelse till dig. Vi fattar inga automatiserade beslut som påverkar dig i betydande grad. Du kan klaga hos dataombudsmannen i Finland eller din lokala tillsynsmyndighet.
 sources Mer information
+request Berätta vilka uppgifter du vill granska eller radera. @mail
+search Äldre versioner kan skicka söktexten till statistiktjänsten medan du skriver.
+legal Juridisk information
+terms Söktexten kan skickas till statistiktjänsten medan du skriver.
